@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-st.tittle("Penjualan Kantin")
+st.title("Penjualan Kantin")
 st.caption("Aplikasi untuk memantau penjualan kantin")
 
 # Membaca dataset dan hitung omzet penjualan
